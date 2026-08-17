@@ -1,0 +1,370 @@
+{
+  "start_year": 2000,
+  "end_year": 2022,
+  "countries": [
+    {
+      "country": "United Kingdom",
+      "gdp_per_capita_growth_pct": 19.9,
+      "co2_per_capita_change_pct": -52.6,
+      "co2_per_capita_start": 9.63,
+      "co2_per_capita_end": 4.56
+    },
+    {
+      "country": "Denmark",
+      "gdp_per_capita_growth_pct": 30.0,
+      "co2_per_capita_change_pct": -51.5,
+      "co2_per_capita_start": 10.17,
+      "co2_per_capita_end": 4.93
+    },
+    {
+      "country": "Gabon",
+      "gdp_per_capita_growth_pct": 50.8,
+      "co2_per_capita_change_pct": -50.5,
+      "co2_per_capita_start": 4.8,
+      "co2_per_capita_end": 2.38
+    },
+    {
+      "country": "Sweden",
+      "gdp_per_capita_growth_pct": 37.8,
+      "co2_per_capita_change_pct": -44.0,
+      "co2_per_capita_start": 6.19,
+      "co2_per_capita_end": 3.46
+    },
+    {
+      "country": "Greece",
+      "gdp_per_capita_growth_pct": 22.3,
+      "co2_per_capita_change_pct": -42.1,
+      "co2_per_capita_start": 9.55,
+      "co2_per_capita_end": 5.53
+    },
+    {
+      "country": "Finland",
+      "gdp_per_capita_growth_pct": 24.2,
+      "co2_per_capita_change_pct": -40.8,
+      "co2_per_capita_start": 11.02,
+      "co2_per_capita_end": 6.53
+    },
+    {
+      "country": "Angola",
+      "gdp_per_capita_growth_pct": 206.1,
+      "co2_per_capita_change_pct": -40.1,
+      "co2_per_capita_start": 0.99,
+      "co2_per_capita_end": 0.59
+    },
+    {
+      "country": "Ireland",
+      "gdp_per_capita_growth_pct": 55.4,
+      "co2_per_capita_change_pct": -39.7,
+      "co2_per_capita_start": 11.9,
+      "co2_per_capita_end": 7.18
+    },
+    {
+      "country": "Qatar",
+      "gdp_per_capita_growth_pct": 182.3,
+      "co2_per_capita_change_pct": -39.5,
+      "co2_per_capita_start": 62.65,
+      "co2_per_capita_end": 37.89
+    },
+    {
+      "country": "Ukraine",
+      "gdp_per_capita_growth_pct": 47.4,
+      "co2_per_capita_change_pct": -39.5,
+      "co2_per_capita_start": 5.76,
+      "co2_per_capita_end": 3.48
+    },
+    {
+      "country": "Portugal",
+      "gdp_per_capita_growth_pct": 22.3,
+      "co2_per_capita_change_pct": -38.6,
+      "co2_per_capita_start": 6.37,
+      "co2_per_capita_end": 3.91
+    },
+    {
+      "country": "Switzerland",
+      "gdp_per_capita_growth_pct": 44.9,
+      "co2_per_capita_change_pct": -38.3,
+      "co2_per_capita_start": 6.07,
+      "co2_per_capita_end": 3.75
+    },
+    {
+      "country": "Belgium",
+      "gdp_per_capita_growth_pct": 24.7,
+      "co2_per_capita_change_pct": -38.2,
+      "co2_per_capita_start": 12.37,
+      "co2_per_capita_end": 7.64
+    },
+    {
+      "country": "United Arab Emirates",
+      "gdp_per_capita_growth_pct": 65.7,
+      "co2_per_capita_change_pct": -37.1,
+      "co2_per_capita_start": 32.14,
+      "co2_per_capita_end": 20.22
+    },
+    {
+      "country": "Spain",
+      "gdp_per_capita_growth_pct": 27.3,
+      "co2_per_capita_change_pct": -35.0,
+      "co2_per_capita_start": 7.54,
+      "co2_per_capita_end": 4.9
+    },
+    {
+      "country": "France",
+      "gdp_per_capita_growth_pct": 18.0,
+      "co2_per_capita_change_pct": -34.9,
+      "co2_per_capita_start": 6.85,
+      "co2_per_capita_end": 4.46
+    },
+    {
+      "country": "Netherlands",
+      "gdp_per_capita_growth_pct": 30.7,
+      "co2_per_capita_change_pct": -33.6,
+      "co2_per_capita_start": 10.72,
+      "co2_per_capita_end": 7.12
+    },
+    {
+      "country": "Uzbekistan",
+      "gdp_per_capita_growth_pct": 138.9,
+      "co2_per_capita_change_pct": -31.6,
+      "co2_per_capita_start": 4.98,
+      "co2_per_capita_end": 3.41
+    },
+    {
+      "country": "United States",
+      "gdp_per_capita_growth_pct": 24.1,
+      "co2_per_capita_change_pct": -30.8,
+      "co2_per_capita_start": 21.4,
+      "co2_per_capita_end": 14.8
+    },
+    {
+      "country": "Hong Kong",
+      "gdp_per_capita_growth_pct": 46.5,
+      "co2_per_capita_change_pct": -30.5,
+      "co2_per_capita_start": 5.93,
+      "co2_per_capita_end": 4.12
+    },
+    {
+      "country": "Italy",
+      "gdp_per_capita_growth_pct": 10.1,
+      "co2_per_capita_change_pct": -30.4,
+      "co2_per_capita_start": 8.2,
+      "co2_per_capita_end": 5.71
+    },
+    {
+      "country": "Jordan",
+      "gdp_per_capita_growth_pct": 32.6,
+      "co2_per_capita_change_pct": -30.3,
+      "co2_per_capita_start": 2.86,
+      "co2_per_capita_end": 1.99
+    },
+    {
+      "country": "Israel",
+      "gdp_per_capita_growth_pct": 42.5,
+      "co2_per_capita_change_pct": -29.8,
+      "co2_per_capita_start": 9.74,
+      "co2_per_capita_end": 6.84
+    },
+    {
+      "country": "Cyprus",
+      "gdp_per_capita_growth_pct": 32.2,
+      "co2_per_capita_change_pct": -29.2,
+      "co2_per_capita_start": 7.5,
+      "co2_per_capita_end": 5.31
+    },
+    {
+      "country": "Czechia",
+      "gdp_per_capita_growth_pct": 88.7,
+      "co2_per_capita_change_pct": -28.4,
+      "co2_per_capita_start": 12.43,
+      "co2_per_capita_end": 8.9
+    },
+    {
+      "country": "Germany",
+      "gdp_per_capita_growth_pct": 39.9,
+      "co2_per_capita_change_pct": -27.7,
+      "co2_per_capita_start": 10.99,
+      "co2_per_capita_end": 7.94
+    },
+    {
+      "country": "Eswatini",
+      "gdp_per_capita_growth_pct": 62.3,
+      "co2_per_capita_change_pct": -27.1,
+      "co2_per_capita_start": 1.16,
+      "co2_per_capita_end": 0.84
+    },
+    {
+      "country": "New Zealand",
+      "gdp_per_capita_growth_pct": 43.7,
+      "co2_per_capita_change_pct": -25.4,
+      "co2_per_capita_start": 8.35,
+      "co2_per_capita_end": 6.23
+    },
+    {
+      "country": "Lebanon",
+      "gdp_per_capita_growth_pct": 41.7,
+      "co2_per_capita_change_pct": -25.1,
+      "co2_per_capita_start": 3.57,
+      "co2_per_capita_end": 2.67
+    },
+    {
+      "country": "Slovakia",
+      "gdp_per_capita_growth_pct": 98.1,
+      "co2_per_capita_change_pct": -24.6,
+      "co2_per_capita_start": 7.66,
+      "co2_per_capita_end": 5.77
+    },
+    {
+      "country": "Canada",
+      "gdp_per_capita_growth_pct": 23.2,
+      "co2_per_capita_change_pct": -23.1,
+      "co2_per_capita_start": 18.34,
+      "co2_per_capita_end": 14.11
+    },
+    {
+      "country": "Nigeria",
+      "gdp_per_capita_growth_pct": 139.6,
+      "co2_per_capita_change_pct": -23.1,
+      "co2_per_capita_start": 0.77,
+      "co2_per_capita_end": 0.59
+    },
+    {
+      "country": "Slovenia",
+      "gdp_per_capita_growth_pct": 51.3,
+      "co2_per_capita_change_pct": -20.6,
+      "co2_per_capita_start": 7.58,
+      "co2_per_capita_end": 6.02
+    },
+    {
+      "country": "Norway",
+      "gdp_per_capita_growth_pct": 63.5,
+      "co2_per_capita_change_pct": -20.2,
+      "co2_per_capita_start": 9.38,
+      "co2_per_capita_end": 7.48
+    },
+    {
+      "country": "Estonia",
+      "gdp_per_capita_growth_pct": 75.9,
+      "co2_per_capita_change_pct": -20.0,
+      "co2_per_capita_start": 11.07,
+      "co2_per_capita_end": 8.86
+    },
+    {
+      "country": "Australia",
+      "gdp_per_capita_growth_pct": 41.8,
+      "co2_per_capita_change_pct": -19.8,
+      "co2_per_capita_start": 18.29,
+      "co2_per_capita_end": 14.66
+    },
+    {
+      "country": "Libya",
+      "gdp_per_capita_growth_pct": 34.4,
+      "co2_per_capita_change_pct": -18.7,
+      "co2_per_capita_start": 10.04,
+      "co2_per_capita_end": 8.16
+    },
+    {
+      "country": "Hungary",
+      "gdp_per_capita_growth_pct": 123.9,
+      "co2_per_capita_change_pct": -18.2,
+      "co2_per_capita_start": 5.72,
+      "co2_per_capita_end": 4.67
+    },
+    {
+      "country": "Austria",
+      "gdp_per_capita_growth_pct": 25.7,
+      "co2_per_capita_change_pct": -17.9,
+      "co2_per_capita_start": 8.26,
+      "co2_per_capita_end": 6.78
+    },
+    {
+      "country": "Japan",
+      "gdp_per_capita_growth_pct": 15.3,
+      "co2_per_capita_change_pct": -17.0,
+      "co2_per_capita_start": 9.92,
+      "co2_per_capita_end": 8.24
+    },
+    {
+      "country": "South Africa",
+      "gdp_per_capita_growth_pct": 53.6,
+      "co2_per_capita_change_pct": -14.3,
+      "co2_per_capita_start": 8.02,
+      "co2_per_capita_end": 6.87
+    },
+    {
+      "country": "Bahrain",
+      "gdp_per_capita_growth_pct": 132.6,
+      "co2_per_capita_change_pct": -14.0,
+      "co2_per_capita_start": 28.67,
+      "co2_per_capita_end": 24.67
+    },
+    {
+      "country": "Mexico",
+      "gdp_per_capita_growth_pct": 25.6,
+      "co2_per_capita_change_pct": -11.1,
+      "co2_per_capita_start": 3.97,
+      "co2_per_capita_end": 3.53
+    },
+    {
+      "country": "Kuwait",
+      "gdp_per_capita_growth_pct": 31.2,
+      "co2_per_capita_change_pct": -10.3,
+      "co2_per_capita_start": 28.13,
+      "co2_per_capita_end": 25.24
+    },
+    {
+      "country": "Romania",
+      "gdp_per_capita_growth_pct": 267.8,
+      "co2_per_capita_change_pct": -9.7,
+      "co2_per_capita_start": 4.23,
+      "co2_per_capita_end": 3.82
+    },
+    {
+      "country": "Cuba",
+      "gdp_per_capita_growth_pct": 89.1,
+      "co2_per_capita_change_pct": -7.6,
+      "co2_per_capita_start": 2.28,
+      "co2_per_capita_end": 2.1
+    },
+    {
+      "country": "Singapore",
+      "gdp_per_capita_growth_pct": 116.8,
+      "co2_per_capita_change_pct": -6.5,
+      "co2_per_capita_start": 9.26,
+      "co2_per_capita_end": 8.66
+    },
+    {
+      "country": "Cameroon",
+      "gdp_per_capita_growth_pct": 43.1,
+      "co2_per_capita_change_pct": -5.6,
+      "co2_per_capita_start": 0.38,
+      "co2_per_capita_end": 0.35
+    },
+    {
+      "country": "North Macedonia",
+      "gdp_per_capita_growth_pct": 97.2,
+      "co2_per_capita_change_pct": -2.9,
+      "co2_per_capita_start": 4.12,
+      "co2_per_capita_end": 4.0
+    },
+    {
+      "country": "Djibouti",
+      "gdp_per_capita_growth_pct": 77.3,
+      "co2_per_capita_change_pct": -1.2,
+      "co2_per_capita_start": 0.49,
+      "co2_per_capita_end": 0.48
+    },
+    {
+      "country": "Poland",
+      "gdp_per_capita_growth_pct": 151.3,
+      "co2_per_capita_change_pct": -1.1,
+      "co2_per_capita_start": 8.29,
+      "co2_per_capita_end": 8.2
+    },
+    {
+      "country": "Croatia",
+      "gdp_per_capita_growth_pct": 97.3,
+      "co2_per_capita_change_pct": -0.9,
+      "co2_per_capita_start": 4.54,
+      "co2_per_capita_end": 4.5
+    }
+  ]
+}

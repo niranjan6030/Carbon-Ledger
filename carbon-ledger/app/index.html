@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Carbon Ledger — Global Emissions, 1900–2024</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="masthead">
+  <div class="masthead__inner">
+    <div class="masthead__mark">
+      <span class="mark__dot"></span>
+      <span class="mark__label">SDG&nbsp;13 · CLIMATE ACTION</span>
+    </div>
+    <nav class="masthead__nav">
+      <a href="#emitters">Emitters</a>
+      <a href="#capita">Per Capita</a>
+      <a href="#decoupling">Decoupling</a>
+      <a href="#method">Method</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__inner">
+      <p class="eyebrow">A reading of 270 years of atmospheric carbon data</p>
+      <h1 class="hero__title">The Carbon<br>Ledger</h1>
+      <p class="hero__dek">Every tonne of CO<span class="sub">2</span> the world has emitted, who emitted it,
+        and which economies are proving growth doesn't have to mean more carbon.</p>
+
+      <div class="hero__stats" id="hero-stats">
+        <!-- populated by JS -->
+      </div>
+    </div>
+    <div class="hero__scale" aria-hidden="true">
+      <div class="hero__scale-bar"></div>
+      <div class="hero__scale-labels">
+        <span>1900</span><span>1950</span><span>2000</span><span id="latest-year-label">2024</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GLOBAL TREND ============ -->
+  <section class="section" id="trend">
+    <div class="section__head">
+      <span class="section__index">Ledger&nbsp;01</span>
+      <h2>The world's running total</h2>
+      <p>Annual global CO<span class="sub">2</span> emissions from fossil fuels and industry. The line
+      rarely bends down — and when it does, it's usually a recession, not a policy.</p>
+    </div>
+    <div class="chart-frame">
+      <canvas id="chart-trend"></canvas>
+    </div>
+  </section>
+
+  <!-- ============ TOP EMITTERS ============ -->
+  <section class="section" id="emitters">
+    <div class="section__head">
+      <span class="section__index">Ledger&nbsp;02</span>
+      <h2>Who's writing the biggest entries</h2>
+      <p>Annual emissions for today's eight largest emitters, traced back to 1950.
+      Toggle a country to isolate its trajectory.</p>
+    </div>
+    <div class="chart-frame chart-frame--tall">
+      <canvas id="chart-emitters"></canvas>
+    </div>
+    <div class="legend" id="emitters-legend"></div>
+  </section>
+
+  <!-- ============ PER CAPITA ============ -->
+  <section class="section" id="capita">
+    <div class="section__head">
+      <span class="section__index">Ledger&nbsp;03</span>
+      <h2>Reframed by person, not by border</h2>
+      <p>Total emissions favor big populations. Per-capita numbers tell a different story —
+      about how each of us, on average, lives.</p>
+    </div>
+    <div class="chart-frame">
+      <canvas id="chart-percapita"></canvas>
+    </div>
+  </section>
+
+  <!-- ============ DECOUPLING ============ -->
+  <section class="section section--feature" id="decoupling">
+    <div class="section__head">
+      <span class="section__index">Ledger&nbsp;04</span>
+      <h2>The decoupling signal</h2>
+      <p>Since 2000, <strong id="decoupling-count">—</strong> countries have grown GDP per capita
+      while <em>cutting</em> per-capita emissions — proof that the link between prosperity and
+      carbon isn't fixed. Sorted by steepest cut.</p>
+    </div>
+    <div class="decoupling-table" id="decoupling-table">
+      <!-- populated by JS -->
+    </div>
+  </section>
+
+  <!-- ============ METHOD ============ -->
+  <section class="section section--method" id="method">
+    <div class="section__head">
+      <span class="section__index">Notes</span>
+      <h2>How this was built</h2>
+    </div>
+    <div class="method__grid">
+      <div class="method__card">
+        <span class="method__label">Source</span>
+        <p>Our World in Data's CO<span class="sub">2</span> &amp; Greenhouse Gas Emissions dataset,
+        compiled from the Global Carbon Project. 218 countries, 1750–2024.</p>
+      </div>
+      <div class="method__card">
+        <span class="method__label">Cleaning</span>
+        <p>Dropped regional aggregates (e.g. "World", "Asia", income-group buckets) to isolate
+        real countries only, verified against ISO-3166 codes.</p>
+      </div>
+      <div class="method__card">
+        <span class="method__label">Decoupling metric</span>
+        <p>GDP per capita growth &gt; 10% and CO<span class="sub">2</span> per capita change &lt; 0%
+        between 2000 and the latest year, restricted to countries with population &gt; 1M.</p>
+      </div>
+      <div class="method__card">
+        <span class="method__label">Stack</span>
+        <p>Python / pandas for cleaning &amp; analysis, vanilla JS + Chart.js for the interface.
+        No frameworks, no black boxes.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Data: <a href="https://github.com/owid/co2-data" target="_blank" rel="noopener">Our World in Data / Global Carbon Project</a>
+  &nbsp;·&nbsp; Built as an independent analysis in support of UN SDG 13</p>
+</footer>
+
+<script src="js/chart.umd.min.js"></script>
+<script src="data/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

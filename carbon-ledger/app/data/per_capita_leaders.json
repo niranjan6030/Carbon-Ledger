@@ -1,0 +1,62 @@
+[
+  {
+    "country": "Qatar",
+    "co2_per_capita": 41.27,
+    "population_m": 3.0
+  },
+  {
+    "country": "Kuwait",
+    "co2_per_capita": 26.25,
+    "population_m": 4.9
+  },
+  {
+    "country": "Bahrain",
+    "co2_per_capita": 24.27,
+    "population_m": 1.6
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "co2_per_capita": 22.93,
+    "population_m": 1.5
+  },
+  {
+    "country": "Saudi Arabia",
+    "co2_per_capita": 20.38,
+    "population_m": 34.0
+  },
+  {
+    "country": "United Arab Emirates",
+    "co2_per_capita": 20.13,
+    "population_m": 11.0
+  },
+  {
+    "country": "Oman",
+    "co2_per_capita": 15.65,
+    "population_m": 5.3
+  },
+  {
+    "country": "Australia",
+    "co2_per_capita": 14.48,
+    "population_m": 26.7
+  },
+  {
+    "country": "United States",
+    "co2_per_capita": 14.2,
+    "population_m": 345.4
+  },
+  {
+    "country": "Kazakhstan",
+    "co2_per_capita": 13.94,
+    "population_m": 20.6
+  },
+  {
+    "country": "Canada",
+    "co2_per_capita": 13.42,
+    "population_m": 39.7
+  },
+  {
+    "country": "Mongolia",
+    "co2_per_capita": 12.86,
+    "population_m": 3.5
+  }
+]
